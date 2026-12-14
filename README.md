@@ -20,7 +20,7 @@
 
 ---
 
-## About
+## <img src="https://api.iconify.design/octicon/person-24.svg?color=%23848d97" width="22" height="22" alt=""> About
 
 I completed my B.Sc. and M.Sc. in Software Engineering at the Institute of Information Technology, University of Dhaka, and now teach at BRAC University. My research is about AI safety: knowing when the behaviour of a model can be trusted. So far I have studied this through large language models for code, asking whether their judgement holds up under a user's pressure and whether their output can be traced back to its source. My Master's thesis on attributing AI-generated code was supported by an ICT Division research fellowship. I am now extending the same concern to computer vision for medical imaging, where a confident but wrong model has real costs.
 
@@ -28,7 +28,7 @@ If a language model will change its answer just because a user sounds confident,
 
 ---
 
-## Publications
+## <img src="https://api.iconify.design/octicon/book-24.svg?color=%23848d97" width="22" height="22" alt=""> Publications
 
 **Can We Trust the Source? A Systematic Review of Watermarking and Attribution for AI-Generated Code**
 <br>**I. A. Fahad**, M. M. N. Fuad · *Information and Software Technology* (Elsevier), 2026
@@ -55,54 +55,54 @@ If a language model will change its answer just because a user sounds confident,
 
 ---
 
-## Selected Work
+## <img src="https://api.iconify.design/octicon/repo-24.svg?color=%23848d97" width="22" height="22" alt=""> Selected Work
 
-### 🛡️ AI safety and trustworthy LLMs for code
+### <img src="https://api.iconify.design/octicon/shield-check-24.svg?color=%23848d97" width="18" height="18" alt=""> AI safety and trustworthy LLMs for code
 
 - **[PromptMark](https://github.com/ahmedfahad04/PromptMark)** · Watermarks code produced by black-box, API-only LLMs. Embedding and detection improve through an iterative feedback loop driven only by prompts.
 - **[Code-Smell-Sycophancy-Mitigation](https://github.com/ahmedfahad04/Code-Smell-Sycophancy-Mitigation)** · Measures how LLMs give in to a user's framing when judging code smells, and reduces it with evidence-guided reasoning prompts.
 - **[PyTypeWizard](https://github.com/ahmedfahad04/PyTypeWizard)** · VS Code extension that finds Python static type errors and repairs them with an LLM, using retrieval over the indexed codebase and a feedback store.
 
-### 🧪 Research contributions
+### <img src="https://api.iconify.design/octicon/git-pull-request-24.svg?color=%23848d97" width="18" height="18" alt=""> Research contributions
 
 - **[UIUCPlus](https://github.com/Intelligent-CAT-Lab/UIUCPlus/pulls?q=is%3Apr+author%3Aahmedfahad04+is%3Amerged)** · 26 merged PRs to the Intelligent CAT Lab (UIUC) evaluation task. Each one analyses a bug or mutant produced by a code language model (CodeBERT, CodeT5, NatGen, LEAM, μBERT) in Java projects such as jackson-databind, joda-time and commons-lang.
 - **UIUC+ Summer Research Program in SE** · With Prof. Darko Marinov. Extended the test suite of the CodeNet C benchmark (merged) and added memory-consumption comparisons to a reproduction of the C→Rust LLM-translation bug study.
 - **Power Quality Monitoring Dashboard** · Data &amp; Design Lab. 8 merged PRs taking the dashboard from a Next.js + FastAPI rebuild to deployment on the lab's servers, built around stakeholder-validated visualisations of power consumption.
 
-### 🌍 Research tools for social impact
+### <img src="https://api.iconify.design/octicon/globe-24.svg?color=%23848d97" width="18" height="18" alt=""> Research tools for social impact
 
 - **[SmartGeoRef](https://ahmedfahad04.github.io/SmartGeoRef/)** · Built for the Bangladesh Institute of Development Studies. Converts scanned land-use maps into georeferenced GeoJSON. Georeferencing a map used to take about a week; 84 maps were processed in a few weeks. [Demo](https://youtu.be/qJEgk4u3RA4)
 - **[EmPower](https://github.com/ahmedfahad04/EmPower)** · Learning tool for autistic children with gaze-based interaction, task scheduling and progress tracking. 2nd place at the Dhaka University Innovation Fair 2024.
 
-### 🗣️ Low-resource Bengali AI
+### <img src="https://api.iconify.design/octicon/comment-discussion-24.svg?color=%23848d97" width="18" height="18" alt=""> Low-resource Bengali AI
 
 - **Bengali mathematical reasoning** · Built chain-of-thought datasets, fine-tuned Qwen-7B (SFT then DPO) and BanglaT5, and merged models with MergeKit. 6th of 70+ teams at BUET DL Sprint 3.0.
 - **Bengali ASR for regional dialects** · Speech recognition pipeline trained on 79+ hours of speech from 373 speakers across 10 regions. 4th of 47 teams at the IUT Datathon.
 - **[Intent-Based Semantic Search](https://github.com/ahmedfahad04/Intent-Based-Semantic-Search-System)** · Fine-tuned BERT with Qdrant, served on EC2 and monitored with Prometheus and Grafana.
 
-### 🔧 Open source
+### <img src="https://api.iconify.design/octicon/repo-forked-24.svg?color=%23848d97" width="18" height="18" alt=""> Open source
 
 - **[zev `#12`](https://github.com/dtnewman/zev/pull/12)** · Added Google Gemini as a model provider to zev, a CLI that turns natural language into terminal commands.
 
 ---
 
-## 🔬 Research Experience
+## <img src="https://api.iconify.design/octicon/beaker-24.svg?color=%23848d97" width="22" height="22" alt=""> Research Experience
 
-- **DSSE Research Group**, IIT, University of Dhaka · Research Assistant (Master's thesis) · Advisor: Dr. Kazi Muheymin-Us-Sakib · 2025 to 2026
-- **Data &amp; Design Lab** · Research Assistant · Advisors: Dr. Moinul Islam Zaber, Dr. Sarker Tanveer Ahmed Rumee · 2025 to 2026
-- **Bangladesh Institute of Development Studies** · Research Assistant · Advisor: Dr. Atonu Rabbani · 2026
-- **UIUC+ Summer Research Program in SE** · Research Intern · Advisor: Prof. Darko Marinov (UIUC) · 2024
+- **[DSSE Research Group](https://dsse.iit.du.ac.bd)**, [IIT, University of Dhaka](https://www.iit.du.ac.bd/) · Research Assistant (Master's thesis) · Advisor: Dr. Kazi Muheymin-Us-Sakib · 2025 to 2026
+- **[Data &amp; Design Lab](https://www.dndlab.org/)** · Research Assistant · Advisors: Dr. Moinul Islam Zaber, Dr. Sarker Tanveer Ahmed Rumee · 2025 to 2026
+- **[Bangladesh Institute of Development Studies](https://bids.org.bd/)** · Research Assistant · Advisor: Dr. Atonu Rabbani · 2026
+- **[UIUC+ Summer Research Program in SE](https://siebelschool.illinois.edu/research/undergraduate-research/srp)** · Research Intern · Advisor: Prof. Darko Marinov (UIUC) · 2024
 
 ---
 
-## 🎓 Education
+## <img src="https://api.iconify.design/octicon/mortar-board-24.svg?color=%23848d97" width="22" height="22" alt=""> Education
 
 - **M.Sc. in Software Engineering**, IIT, University of Dhaka · 2025 to 2026
 - **B.Sc. in Software Engineering**, IIT, University of Dhaka · 2020 to 2025
 
 ---
 
-## 🏆 Honours
+## <img src="https://api.iconify.design/octicon/trophy-24.svg?color=%23848d97" width="22" height="22" alt=""> Honours
 
 | Award | Event | Year |
 |---|---|:--:|
@@ -117,7 +117,7 @@ If a language model will change its answer just because a user sounds confident,
 
 ---
 
-## 🧰 Stack
+## <img src="https://api.iconify.design/octicon/tools-24.svg?color=%23848d97" width="22" height="22" alt=""> Stack
 
 **Research and ML**
 <br><img src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -138,7 +138,7 @@ If a language model will change its answer just because a user sounds confident,
 
 ---
 
-## 📊 GitHub Activity
+## <img src="https://api.iconify.design/octicon/graph-24.svg?color=%23848d97" width="22" height="22" alt=""> GitHub Activity
 
 <p align="center">
   <picture>
